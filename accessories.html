@@ -1,0 +1,339 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trang danh mục phụ kiện</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./accessories.css">
+    <link href="header.css" rel="stylesheet" type="text/css">
+    <style>
+      .navbar {
+          display: block !important; 
+          background-color: #000;
+          color: #fff;
+          padding: 25px 0;
+          text-align: center;
+          font-family: 'Times New Roman', serif;
+          width: 100%;
+          margin-bottom: 40px;
+      }
+      .navbar a {
+          display: inline-block;
+          color: #fff;
+          text-decoration: none;
+          margin: 0 10px;
+          font-size: 13px;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+      }
+      .navbar a:hover { color: #ccc; }
+      .navbar .logo {
+          display: block;
+          font-weight: bold;
+          font-size: 28px;
+          margin-bottom: 20px;
+          letter-spacing: 8px;
+          text-transform: uppercase;
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0;">
+    <div class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="Giới thiệu.html" style="color: #ccc; font-weight: bold;">Giới thiệu</a>
+        <a href="bosuutapxhe.html">BST xuân hè</a>
+        <a href="thu-dong.html">BST thu đông</a>
+        <a href="accessories.html">Phụ kiện</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="khuyen-mai.html">Khuyến mãi</a>
+        <a href="Tin tức.html">Tin tức</a>
+        <a href="ourpartner.html">Đối tác</a>
+        <a href="contact.html">Liên hệ</a>
+        <a href="store.html">Cửa hàng</a>
+         <a href="Chi tiết.html">Chi tiết</a>
+    </div>
+
+    <section id="accessories" class="container">
+        <div class="d-flex gap-2 mb-3">
+            <a href="#all" class="btn btn-success">Tất cả</a>
+            <a href="#shirts" class="btn btn-outline-secondary">Áo</a>
+            <a href="#pants" class="btn btn-outline-secondary">Quần</a>
+            <a href="#bags" class="btn btn-outline-secondary">Túi</a>
+            <a href="#wallets" class="btn btn-outline-secondary">Bóp</a>
+            <a href="#shoes" class="btn btn-outline-secondary">Giày/Dép</a>
+            <a href="#accessories-items" class="btn btn-outline-secondary">Phụ kiện</a>
+        </div>
+        <div class="d-flex gap-3 justify-content-end">
+            <select class="form-control" id="exampleFormControlSelect1" style="max-width: 250px;">
+                <option selected disabled>--- Chọn mức giá ---</option>
+                <option value="1">Dưới 100.000đ</option>
+                <option value="2">Từ 100.000đ - 300.000đ</option>
+                <option value="3">Từ 300.000đ - 500.000đ</option>
+                <option value="4">Từ 500.000đ - 1.000.000đ</option>
+                <option value="5">Trên 1.000.000đ</option>
+            </select>
+            <select class="form-control" id="exampleFormControlSelect2" style="max-width: 250px;">
+                <option selected disabled>--- Chọn môi trường ---</option>
+                <option value="1">Mặc hằng ngày</option>
+                <option value="2">Mặc ở nhà</option>
+                <option value="3">Mặc ra đường</option>
+                <option value="4">Mặc vận động</option>
+                <option value="5">Công sở</option>
+                <option value="6">Thể thao</option>
+            </select>
+            <select class="form-control" id="exampleFormControlSelect3" style="max-width: 250px;">
+                <option selected disabled>--- Chọn danh mục ---</option>
+                <option value="1">Local Brand Việt Nam</option>
+                <option value="2">Hàng nhập khẩu</option>
+                <option value="3">Chất liệu Da thật</option>
+                <option value="4">Chất liệu 100% Cotton</option>
+            </select>
+            <select class="form-control" id="exampleFormControlSelect4" style="max-width: 250px;">
+                <option selected disabled>--- Sắp xếp theo ---</option>
+                <option value="1">Mới nhất</option>
+                <option value="2">Bán chạy nhất</option>
+                <option value="3">Giá: Thấp đến Cao</option>
+                <option value="4">Giá: Cao đến Thấp</option>
+            </select>
+        </div>
+        <div class="accessories-categories row">
+            <h4 class="title">Danh mục</h4>
+            <div class="accessories-block col-2">
+                <div class="d-flex flex-column gap-2 mb-3">
+                    <a style="width: 120px" href="#all" class="text-start btn btn-success">Tất cả</a>
+                    <a style="width: 120px" href="#shirts" class="text-start btn btn-outline-secondary">Áo</a>
+                    <a style="width: 120px" href="#pants" class="text-start btn btn-outline-secondary">Quần</a>
+                    <a style="width: 120px" href="#bags" class="text-start btn btn-outline-secondary">Túi</a>
+                    <a style="width: 120px" href="#wallets" class="text-start btn btn-outline-secondary">Bóp</a>
+                    <a style="width: 120px" href="#shoes" class="text-start btn btn-outline-secondary">Giày/Dép</a>
+                    <a style="width: 120px" href="#accessories" class="text-start btn btn-outline-secondary">Phụ kiện</a>
+                </div>
+                <div class="d-flex flex-column gap-2 mb-5 questions">
+                    <h5 class="question-title">Câu hỏi thường gặp</h5>
+                    <span class="question">Giới thiệu | Hướng dẫn Đổi & Trả hàng</span>
+                    <span class="question">Đơn hàng trực tuyến | Cách hoàn trả đơn hàng</span>
+                    <span class="question">Giao hàng | Phương thức và Chi phí giao hàng</span>
+                    <span class="question">Hướng Dẫn Xuất Hoá Đơn VAT tại Cửa Hàng và Mua Hàng Trực Tuyến</span>
+                    <span class="question">Giới thiệu | Video mở kiện hàng cho đơn hàng online</span>
+                </div>
+                <div class="d-flex flex-column gap-2 mb-3 questions">
+                    <h5 class="question-title">Thông tin khác</h5>
+                    <span class="question">Thông tin doanh nghiệp</span>
+                    <span class="question">Các dự án phát triển bền vững</span>
+                    <span class="question">Điều khoản sử dụng</span>
+                    <span class="question">Chính sách bảo mật</span>
+                    <span class="question">Các thông tin khác</span>
+                </div>
+            </div>
+            <div class="accessories-block col-8">
+                <div class="row products g-2">
+                    <h5 class="title-product">Áo</h5>
+                    <div class="col-3 product">
+                        <img src="./images/ao-tank-top-nu-pkb-exdry-classics-5_2-navy.avif">
+                        <div class="product-info">
+                            <span class="name">Áo tanktop Pickleball Driveshot Essentials</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU001</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Thấm hút và co giãn</li>
+                                <li>Lót liền áo</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 279.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                        <img src="./images/ao-tshirt-pickleball-nu-co-v-zero-mark-xanh-la-nhat_1.avif">
+                        <div class="product-info">
+                            <span class="name">Áo Tshirt Pickleball nữ cổ V Zero Mark</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU002</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Khô thoáng, thấm hút</li>
+                                <li>Hạn chế bết dính</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 359.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                        <img src="./images/Ao_bra_the_thao_AirCross_26CM.WAWSW_24.avif">
+                        <div class="product-info">
+                            <span class="name">Áo bra thể thao AirCross</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU003</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Yoga & Pilates, Aerobic, mặc hàng ngày</li>
+                                <li>Các hoạt động cường độ nhẹ</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 399.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                       <img src="./images/25CM.WCWTO.CRA625_thumb_1.avif">
+                        <div class="product-info">
+                            <span class="name">Áo Croptop nữ Cotton Poly</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU004</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Thoáng khí, Nhanh khô</li>
+                                <li>Hạn chế nhăn</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 399.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row products g-2">
+                    <h5 class="title-product">Quần</h5>
+                    <div class="col-3 product">
+                        <img src="./images/legging-yoga-ribbed-33292-den_26.avif">
+                        <div class="product-info">
+                            <span class="name">Quần Legging Ribbed</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU005</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Co giãn linh hoạt</li>
+                                <li>Thiết kế gân nổi tôn dáng</li>
+                                <li>Hỗ trợ vận động nhẹ</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 399.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                        <img src="./images/quan-tights-lunaflex-exdry-364-den.avif">
+                        <div class="product-info">
+                            <span class="name">Quần Tights LunaFlex Exdry</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU006</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Thoáng khí & thấm hút tốt</li>
+                                <li>Interlock Knit ổn định</li>
+                                <li>Hỗ trợ vận động nhẹ</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 199.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                        <img src="./images/legging-7-8-yoga-coolflex-light-support-3-nau-mocha-1_91.avif">
+                        <div class="product-info">
+                            <span class="name">Quần Legging 7/8 CoolFlex Light Support</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU007</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Yoga & Pilates, Aerobic</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 367.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 product">
+                        <img src="./images/vay-thun-knit-aline-pickleball-essentials-839-trang.avif">
+                        <div class="product-info">
+                            <span class="name">Váy thun knit Aline Pickleball Essentials</span>
+                            <span class="sku"><b style="font-style: italic;">Mã:</b> SKU008</span>
+                            <span class="desc"><b style="font-style: italic;">Mô tả:</b></span>
+                            <ul class="list-desc">
+                                <li>Thoáng khí và nhẹ</li>
+                                <li>Cạp thun cao 6cm</li>
+                                <li>Quần bảo hộ ôm gọn và túi đựng tiện lợi</li>
+                            </ul>
+                            <span class="price"><b style="font-style: italic;">Giá:</b> 399.000đ</span>
+                            <div class="sizes">
+                                <span><b style="font-style: italic;">Sizes:</b></span>
+                                <div class="sizes-list">
+                                    <span class="active">XS</span>
+                                    <span>S</span>
+                                    <span>M</span>
+                                    <span>L</span>
+                                    <span>XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accessories-block col-2">
+                <div class="benefits">
+                    <p class="benefit"><img src="./images/check.png" /> Miễn phí vận chuyển đơn từ 200K</p>
+                    <p class="benefit"><img src="./images/check.png" /> Ưu đãi ngày đôi</p>
+                    <p class="benefit"><img src="./images/check.png" /> Hoàn tiền 5% cho thành viên kim cương</p>
+                    <p class="benefit"><img src="./images/check.png" /> Tặng voucher 100K vào sinh nhật</p>
+                    <p class="benefit"><img src="./images/check.png" /> Tặng túi tote xịn cho đơn hàng từ 2 triệu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+  </body>
+</html>

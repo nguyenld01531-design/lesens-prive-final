@@ -1,0 +1,35 @@
+@charset "utf-8";
+/* CSS Document */
+
+ body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #000;
+        }
+        .navbar {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 25px 0;
+        }
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+		}
+		  .navbar a:hover {
+            color: #ccc;
+        }
+        .logo {
+            display: block;
+            font-weight: bold;
+            font-size: 28px;
+            margin-bottom: 20px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+        }

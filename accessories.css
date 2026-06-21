@@ -1,0 +1,180 @@
+#accessories {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+
+#accessories .title {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-align: left;
+    background: #171710;
+    padding: 6px 8px;
+}
+
+.btn:focus, 
+.btn:active:focus, 
+.btn-check:focus + .btn {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+#accessories .accessories-categories {
+    margin: 30px 0px;
+    overflow: hidden;
+}
+
+#accessories .accessories-categories .accessories-block {
+  padding: 0px;
+}
+
+#accessories .accessories-categories .accessories-block .products {
+  margin: 0px;
+  margin-bottom: 30px;
+}
+
+#accessories .accessories-categories .accessories-block .products .title-product {
+  font-size: 26px;
+  font-style: italic;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #212529;
+  background: #f8f9fa;
+  padding: 8px 15px;
+  border-left: 5px solid #198754;
+  margin-bottom: 0px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product {
+  height: auto;
+}
+
+#accessories .accessories-categories .accessories-block .products .product img {
+  height: 500px;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info {
+  margin-top: 10px;
+  padding: 8px 6px;
+  border: 1px solid #171710;
+  border-radius: 8px;
+  background-color: #DDDDDD;
+  min-height: 380px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .name {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #212529;
+  text-align: left;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .sku {
+  display: block;
+  margin-bottom: 12px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .list-desc {
+  margin-bottom: 12px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .price {
+  font-weight: bold;
+  color: red;
+  display: block;
+  margin-bottom: 12px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .price b {
+  color: black;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .sizes-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .sizes-list span {
+  width: 30px;
+  height: 30px;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #EEEEEE;
+  border-radius: 100%;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.3s linear;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .sizes-list span.active {
+  background: #8FDDDF;
+}
+
+#accessories .accessories-categories .accessories-block .products .product .product-info .sizes-list span:hover {
+  background: #AACCD6;
+}
+
+#accessories .accessories-categories .accessories-block .questions {
+  display: flex;
+  flex-direction: column;
+  margin-top: 300px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1F150C;
+  margin-right: 10px;
+}
+
+#accessories .accessories-categories .accessories-block .question-title {
+  font-size: 20px;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+#accessories .accessories-categories .accessories-block .questions .question {
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  border-left: 5px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+#accessories .accessories-categories .accessories-block .questions p {
+  transition: all 0.3s linear;
+}
+
+#accessories .accessories-categories .accessories-block .questions p:hover {
+  color: #622B14;
+}
+
+#accessories .accessories-categories .accessories-block .benefits {
+  display: flex;
+  flex-direction: column;
+  padding: 100px 8px;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+  color: #1F150C;
+  background-color: #F5F5F5;
+}
+
+#accessories .accessories-categories .accessories-block .benefits p {
+  transition: all 0.3s linear;
+}
+
+#accessories .accessories-categories .accessories-block .benefits p:hover {
+  color: #622B14;
+}
